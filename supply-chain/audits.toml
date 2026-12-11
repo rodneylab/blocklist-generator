@@ -41,6 +41,11 @@ who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-deploy"
 version = "0.7.8"
 
+[[audits.arrayvec]]
+who = "Rodney Lab <codesign@rodneylab.com>"
+criteria = "safe-to-deploy"
+version = "0.7.9"
+
 [[audits.askama]]
 who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-deploy"
@@ -135,6 +140,11 @@ version = "1.5.0"
 who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-deploy"
 version = "1.18.2"
+
+[[audits.bit-vec]]
+who = "Rodney Lab <codesign@rodneylab.com>"
+criteria = "safe-to-run"
+version = "0.10.2"
 
 [[audits.bitflags]]
 who = "Rodney Lab <codesign@rodneylab.com>"
@@ -661,6 +671,11 @@ who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-deploy"
 delta = "0.28.1 -> 0.29.0"
 
+[[audits.globset]]
+who = "Rodney Lab <codesign@rodneylab.com>"
+criteria = "safe-to-run"
+version = "0.4.22"
+
 [[audits.h2]]
 who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-deploy"
@@ -806,6 +821,11 @@ who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-deploy"
 version = "1.2.2"
 
+[[audits.ignore]]
+who = "Rodney Lab <codesign@rodneylab.com>"
+criteria = "safe-to-run"
+version = "0.4.35"
+
 [[audits.insta]]
 who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-run"
@@ -860,6 +880,11 @@ version = "2.12.0"
 who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-deploy"
 version = "2.12.2"
+
+[[audits.ipnet]]
+who = "Rodney Lab <codesign@rodneylab.com>"
+criteria = "safe-to-deploy"
+version = "2.12.3"
 
 [[audits.iri-string]]
 who = "Rodney Lab <codesign@rodneylab.com>"
@@ -1262,6 +1287,11 @@ who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-deploy"
 version = "0.10.3"
 
+[[audits.rand]]
+who = "Rodney Lab <codesign@rodneylab.com>"
+criteria = "safe-to-deploy"
+version = "0.10.4"
+
 [[audits.rand_chacha]]
 who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-run"
@@ -1291,6 +1321,11 @@ version = "0.10.1"
 who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-run"
 version = "0.10.1"
+
+[[audits.rand_pcg]]
+who = "Rodney Lab <codesign@rodneylab.com>"
+criteria = "safe-to-deploy"
+version = "0.10.3"
 
 [[audits.rand_xorshift]]
 who = "Rodney Lab <codesign@rodneylab.com>"
@@ -1351,6 +1386,11 @@ version = "2.1.2"
 who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-deploy"
 version = "2.1.3"
+
+[[audits.rustc-hash]]
+who = "Rodney Lab <codesign@rodneylab.com>"
+criteria = "safe-to-deploy"
+version = "2.1.4"
 
 [[audits.rustc_version]]
 who = "Rodney Lab <codesign@rodneylab.com>"
@@ -1602,6 +1642,11 @@ who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-deploy"
 version = "0.103.16"
 
+[[audits.rustls-webpki]]
+who = "Rodney Lab <codesign@rodneylab.com>"
+criteria = "safe-to-deploy"
+version = "0.103.17"
+
 [[audits.rustversion]]
 who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-deploy"
@@ -1712,6 +1757,11 @@ who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-deploy"
 version = "1.15.1"
 
+[[audits.smallvec]]
+who = "Rodney Lab <codesign@rodneylab.com>"
+criteria = "safe-to-deploy"
+version = "1.16.4"
+
 [[audits.stringprep]]
 who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-deploy"
@@ -1741,6 +1791,11 @@ version = "1.0.1"
 who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-deploy"
 version = "1.0.2"
+
+[[audits.sync_wrapper]]
+who = "Rodney Lab <codesign@rodneylab.com>"
+criteria = "safe-to-deploy"
+version = "1.0.3"
 
 [[audits.synstructure]]
 who = "Rodney Lab <codesign@rodneylab.com>"
@@ -2007,6 +2062,11 @@ who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-deploy"
 version = "0.4.79"
 
+[[audits.wasm-bindgen-futures]]
+who = "Rodney Lab <codesign@rodneylab.com>"
+criteria = "safe-to-deploy"
+version = "0.4.80"
+
 [[audits.wasm-bindgen-macro]]
 who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-deploy"
@@ -2042,10 +2102,20 @@ who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-deploy"
 version = "0.2.129"
 
+[[audits.wasm-bindgen-macro]]
+who = "Rodney Lab <codesign@rodneylab.com>"
+criteria = "safe-to-deploy"
+version = "0.2.130"
+
 [[audits.wasm-bindgen-macro-support]]
 who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-deploy"
 version = "0.2.104"
+
+[[audits.wasm-bindgen-macro-support]]
+who = "Rodney Lab <codesign@rodneylab.com>"
+criteria = "safe-to-deploy"
+version = "0.2.130"
 
 [[audits.wasm-bindgen-shared]]
 who = "Rodney Lab <codesign@rodneylab.com>"
@@ -2077,6 +2147,11 @@ who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-deploy"
 version = "0.2.129"
 
+[[audits.wasm-bindgen-shared]]
+who = "Rodney Lab <codesign@rodneylab.com>"
+criteria = "safe-to-deploy"
+version = "0.2.130"
+
 [[audits.web-sys]]
 who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-deploy"
@@ -2106,6 +2181,11 @@ version = "0.3.98"
 who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-deploy"
 version = "0.3.106"
+
+[[audits.web-sys]]
+who = "Rodney Lab <codesign@rodneylab.com>"
+criteria = "safe-to-deploy"
+version = "0.3.107"
 
 [[audits.webpki-root-certs]]
 who = "Rodney Lab <codesign@rodneylab.com>"
@@ -2367,6 +2447,11 @@ who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-deploy"
 version = "0.8.63"
 
+[[audits.zerocopy]]
+who = "Rodney Lab <codesign@rodneylab.com>"
+criteria = "safe-to-deploy"
+version = "0.8.66"
+
 [[audits.zerocopy-derive]]
 who = "Rodney Lab <codesign@rodneylab.com>"
 criteria = "safe-to-deploy"
@@ -2462,31 +2547,31 @@ end = "2026-11-14"
 criteria = "safe-to-deploy"
 user-id = 6743 # Ed Page (epage)
 start = "2023-03-16"
-end = "2026-07-25"
+end = "2027-12-09"
 
 [[trusted.anstyle]]
 criteria = "safe-to-deploy"
 user-id = 6743 # Ed Page (epage)
 start = "2022-05-18"
-end = "2026-07-25"
+end = "2027-12-10"
 
 [[trusted.anstyle-parse]]
 criteria = "safe-to-deploy"
 user-id = 6743 # Ed Page (epage)
 start = "2023-03-08"
-end = "2026-07-25"
+end = "2027-12-09"
 
 [[trusted.anstyle-query]]
 criteria = "safe-to-deploy"
 user-id = 6743 # Ed Page (epage)
 start = "2023-04-13"
-end = "2026-07-25"
+end = "2027-12-11"
 
 [[trusted.anstyle-wincon]]
 criteria = "safe-to-deploy"
 user-id = 6743 # Ed Page (epage)
 start = "2023-03-08"
-end = "2026-07-25"
+end = "2027-12-09"
 
 [[trusted.anyhow]]
 criteria = "safe-to-deploy"
@@ -2540,7 +2625,7 @@ end = "2025-06-01"
 criteria = "safe-to-deploy"
 user-id = 189 # Andrew Gallant (BurntSushi)
 start = "2019-04-02"
-end = "2026-11-15"
+end = "2027-12-11"
 
 [[trusted.bumpalo]]
 criteria = "safe-to-deploy"
@@ -2558,7 +2643,7 @@ end = "2025-07-30"
 criteria = "safe-to-deploy"
 user-id = 6741 # Alice Ryhl (Darksonn)
 start = "2021-01-11"
-end = "2026-11-15"
+end = "2027-12-10"
 
 [[trusted.cc]]
 criteria = "safe-to-deploy"
@@ -2606,7 +2691,13 @@ end = "2027-04-22"
 criteria = "safe-to-deploy"
 user-id = 6743 # Ed Page (epage)
 start = "2023-04-13"
-end = "2026-07-28"
+end = "2027-12-09"
+
+[[trusted.console]]
+criteria = "safe-to-deploy"
+user-id = 4556 # Dirkjan Ochtman (djc)
+start = "2024-12-16"
+end = "2027-12-11"
 
 [[trusted.displaydoc]]
 criteria = "safe-to-deploy"
@@ -2650,6 +2741,12 @@ user-id = 539 # Josh Stone (cuviper)
 start = "2025-08-29"
 end = "2027-04-22"
 
+[[trusted.form_urlencoded]]
+criteria = "safe-to-deploy"
+user-id = 1139 # Manish Goregaokar (Manishearth)
+start = "2021-02-19"
+end = "2027-12-09"
+
 [[trusted.glob]]
 criteria = "safe-to-deploy"
 user-id = 55123 # rust-lang-owner
@@ -2666,7 +2763,7 @@ end = "2027-10-12"
 criteria = "safe-to-deploy"
 user-id = 359 # Sean McArthur (seanmonstar)
 start = "2019-03-13"
-end = "2026-10-13"
+end = "2027-12-10"
 
 [[trusted.hashbrown]]
 criteria = "safe-to-deploy"
@@ -2708,7 +2805,7 @@ end = "2025-06-01"
 criteria = "safe-to-deploy"
 user-id = 359 # Sean McArthur (seanmonstar)
 start = "2019-03-01"
-end = "2026-11-15"
+end = "2027-12-10"
 
 [[trusted.hyper-tls]]
 criteria = "safe-to-deploy"
@@ -2728,11 +2825,23 @@ user-id = 1139 # Manish Goregaokar (Manishearth)
 start = "2022-09-27"
 end = "2027-05-01"
 
+[[trusted.icu_collections]]
+criteria = "safe-to-deploy"
+user-id = 166196 # Robert Bastian (robertbastian)
+start = "2023-01-26"
+end = "2027-10-27"
+
 [[trusted.icu_locale_core]]
 criteria = "safe-to-deploy"
 user-id = 1139 # Manish Goregaokar (Manishearth)
 start = "2025-02-26"
 end = "2026-11-14"
+
+[[trusted.icu_locale_core]]
+criteria = "safe-to-deploy"
+user-id = 166196 # Robert Bastian (robertbastian)
+start = "2025-05-07"
+end = "2027-10-27"
 
 [[trusted.icu_normalizer]]
 criteria = "safe-to-deploy"
@@ -2740,11 +2849,23 @@ user-id = 1139 # Manish Goregaokar (Manishearth)
 start = "2021-04-29"
 end = "2026-11-14"
 
+[[trusted.icu_normalizer]]
+criteria = "safe-to-deploy"
+user-id = 166196 # Robert Bastian (robertbastian)
+start = "2023-01-26"
+end = "2027-10-27"
+
 [[trusted.icu_normalizer_data]]
 criteria = "safe-to-deploy"
 user-id = 1139 # Manish Goregaokar (Manishearth)
 start = "2023-10-03"
 end = "2026-11-14"
+
+[[trusted.icu_normalizer_data]]
+criteria = "safe-to-deploy"
+user-id = 166196 # Robert Bastian (robertbastian)
+start = "2023-11-16"
+end = "2027-10-27"
 
 [[trusted.icu_properties]]
 criteria = "safe-to-deploy"
@@ -2752,17 +2873,35 @@ user-id = 1139 # Manish Goregaokar (Manishearth)
 start = "2022-01-31"
 end = "2026-11-14"
 
+[[trusted.icu_properties]]
+criteria = "safe-to-deploy"
+user-id = 166196 # Robert Bastian (robertbastian)
+start = "2023-01-26"
+end = "2027-10-27"
+
 [[trusted.icu_properties_data]]
 criteria = "safe-to-deploy"
 user-id = 1139 # Manish Goregaokar (Manishearth)
 start = "2023-10-03"
 end = "2026-11-14"
 
+[[trusted.icu_properties_data]]
+criteria = "safe-to-deploy"
+user-id = 166196 # Robert Bastian (robertbastian)
+start = "2023-11-16"
+end = "2027-10-27"
+
 [[trusted.icu_provider]]
 criteria = "safe-to-deploy"
 user-id = 1139 # Manish Goregaokar (Manishearth)
 start = "2022-01-31"
 end = "2026-11-14"
+
+[[trusted.icu_provider]]
+criteria = "safe-to-deploy"
+user-id = 166196 # Robert Bastian (robertbastian)
+start = "2022-10-08"
+end = "2027-10-27"
 
 [[trusted.id-arena]]
 criteria = "safe-to-deploy"
@@ -2800,17 +2939,35 @@ user-id = 189 # Andrew Gallant (BurntSushi)
 start = "2024-02-17"
 end = "2027-05-01"
 
+[[trusted.jiff]]
+criteria = "safe-to-deploy"
+trusted-publisher = "github:BurntSushi/jiff"
+start = "2026-11-02"
+end = "2027-12-11"
+
 [[trusted.jiff-core]]
 criteria = "safe-to-deploy"
 user-id = 189 # Andrew Gallant (BurntSushi)
 start = "2026-06-30"
 end = "2027-10-12"
 
+[[trusted.jiff-core]]
+criteria = "safe-to-deploy"
+trusted-publisher = "github:BurntSushi/jiff"
+start = "2026-11-02"
+end = "2027-12-10"
+
 [[trusted.jiff-static]]
 criteria = "safe-to-deploy"
 user-id = 189 # Andrew Gallant (BurntSushi)
 start = "2025-03-06"
 end = "2027-04-30"
+
+[[trusted.jiff-static]]
+criteria = "safe-to-deploy"
+trusted-publisher = "github:BurntSushi/jiff"
+start = "2026-11-02"
+end = "2027-12-09"
 
 [[trusted.jobserver]]
 criteria = "safe-to-deploy"
@@ -2878,17 +3035,23 @@ user-id = 2915 # Amanieu d'Antras (Amanieu)
 start = "2019-05-04"
 end = "2025-06-01"
 
+[[trusted.log]]
+criteria = "safe-to-deploy"
+trusted-publisher = "github:rust-lang/log"
+start = "2026-10-30"
+end = "2027-12-10"
+
 [[trusted.memchr]]
 criteria = "safe-to-deploy"
 user-id = 189 # Andrew Gallant (BurntSushi)
 start = "2019-07-07"
-end = "2026-10-01"
+end = "2027-12-10"
 
 [[trusted.mime]]
 criteria = "safe-to-deploy"
 user-id = 359 # Sean McArthur (seanmonstar)
 start = "2019-09-09"
-end = "2025-06-01"
+end = "2027-12-10"
 
 [[trusted.mio]]
 criteria = "safe-to-deploy"
@@ -2925,6 +3088,12 @@ criteria = "safe-to-deploy"
 user-id = 1 # Alex Crichton (alexcrichton)
 start = "2020-08-04"
 end = "2026-01-29"
+
+[[trusted.openssl-probe]]
+criteria = "safe-to-deploy"
+user-id = 4556 # Dirkjan Ochtman (djc)
+start = "2025-12-29"
+end = "2027-10-27"
 
 [[trusted.parking_lot]]
 criteria = "safe-to-deploy"
@@ -2984,19 +3153,19 @@ end = "2027-04-22"
 criteria = "safe-to-deploy"
 user-id = 189 # Andrew Gallant (BurntSushi)
 start = "2019-02-27"
-end = "2026-11-01"
+end = "2027-12-10"
 
 [[trusted.regex-automata]]
 criteria = "safe-to-deploy"
 user-id = 189 # Andrew Gallant (BurntSushi)
 start = "2019-02-25"
-end = "2026-11-14"
+end = "2027-12-10"
 
 [[trusted.regex-syntax]]
 criteria = "safe-to-deploy"
 user-id = 189 # Andrew Gallant (BurntSushi)
 start = "2019-03-30"
-end = "2026-10-12"
+end = "2027-12-10"
 
 [[trusted.reqwest]]
 criteria = "safe-to-deploy"
@@ -3021,6 +3190,24 @@ criteria = "safe-to-deploy"
 user-id = 6825 # Dan Gohman (sunfishcode)
 start = "2021-10-29"
 end = "2026-10-31"
+
+[[trusted.rustls]]
+criteria = "safe-to-deploy"
+user-id = 2751 # Joe Birr-Pixton (ctz)
+start = "2019-04-02"
+end = "2027-12-10"
+
+[[trusted.rustls-pki-types]]
+criteria = "safe-to-deploy"
+user-id = 2751 # Joe Birr-Pixton (ctz)
+start = "2023-09-07"
+end = "2027-12-10"
+
+[[trusted.rustls-webpki]]
+criteria = "safe-to-deploy"
+user-id = 2751 # Joe Birr-Pixton (ctz)
+start = "2023-01-09"
+end = "2027-12-10"
 
 [[trusted.rustversion]]
 criteria = "safe-to-deploy"
@@ -3135,6 +3322,12 @@ criteria = "safe-to-deploy"
 user-id = 1139 # Manish Goregaokar (Manishearth)
 start = "2021-01-14"
 end = "2026-11-14"
+
+[[trusted.tinystr]]
+criteria = "safe-to-deploy"
+user-id = 166196 # Robert Bastian (robertbastian)
+start = "2023-01-26"
+end = "2027-10-27"
 
 [[trusted.tokio]]
 criteria = "safe-to-deploy"
@@ -3254,7 +3447,7 @@ end = "2026-02-04"
 criteria = "safe-to-deploy"
 user-id = 189 # Andrew Gallant (BurntSushi)
 start = "2019-06-09"
-end = "2026-01-02"
+end = "2027-12-10"
 
 [[trusted.want]]
 criteria = "safe-to-deploy"
@@ -3310,6 +3503,24 @@ user-id = 1 # Alex Crichton (alexcrichton)
 start = "2019-03-04"
 end = "2025-06-01"
 
+[[trusted.webpki-root-certs]]
+criteria = "safe-to-deploy"
+user-id = 2751 # Joe Birr-Pixton (ctz)
+start = "2024-11-21"
+end = "2027-10-27"
+
+[[trusted.windows-link]]
+criteria = "safe-to-deploy"
+user-id = 64539 # Kenny Kerr (kennykerr)
+start = "2024-07-17"
+end = "2027-12-10"
+
+[[trusted.windows-sys]]
+criteria = "safe-to-deploy"
+user-id = 64539 # Kenny Kerr (kennykerr)
+start = "2021-11-15"
+end = "2027-12-11"
+
 [[trusted.windows-targets]]
 criteria = "safe-to-deploy"
 user-id = 64539 # Kenny Kerr (kennykerr)
@@ -3326,7 +3537,7 @@ end = "2025-05-14"
 criteria = "safe-to-deploy"
 user-id = 6743 # Ed Page (epage)
 start = "2023-02-22"
-end = "2026-07-25"
+end = "2027-12-10"
 
 [[trusted.writeable]]
 criteria = "safe-to-deploy"
@@ -3339,6 +3550,12 @@ criteria = "safe-to-deploy"
 user-id = 1139 # Manish Goregaokar (Manishearth)
 start = "2021-05-01"
 end = "2026-11-14"
+
+[[trusted.yoke]]
+criteria = "safe-to-deploy"
+user-id = 166196 # Robert Bastian (robertbastian)
+start = "2023-01-26"
+end = "2027-10-27"
 
 [[trusted.yoke-derive]]
 criteria = "safe-to-deploy"
@@ -3370,11 +3587,23 @@ user-id = 1139 # Manish Goregaokar (Manishearth)
 start = "2021-04-19"
 end = "2026-11-15"
 
+[[trusted.zerovec]]
+criteria = "safe-to-deploy"
+user-id = 166196 # Robert Bastian (robertbastian)
+start = "2023-01-26"
+end = "2027-10-27"
+
 [[trusted.zerovec-derive]]
 criteria = "safe-to-deploy"
 user-id = 1139 # Manish Goregaokar (Manishearth)
 start = "2021-12-11"
 end = "2026-11-14"
+
+[[trusted.zerovec-derive]]
+criteria = "safe-to-deploy"
+user-id = 166196 # Robert Bastian (robertbastian)
+start = "2023-01-26"
+end = "2027-10-27"
 
 [[trusted.zmij]]
 criteria = "safe-to-deploy"
