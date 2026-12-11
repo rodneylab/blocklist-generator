@@ -17,10 +17,10 @@ jobs:
     name: Test
     permissions:
       contents: read
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       - name: Harden Runner
-        uses: step-security/harden-runner@v2.19.4
+        uses: step-security/harden-runner@v2.24.0
         with:
           egress-policy: audit
           disable-telemetry: true
@@ -34,10 +34,10 @@ jobs:
     name: Rustfmt
     permissions:
       contents: read
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       - name: Harden Runner
-        uses: step-security/harden-runner@v2.19.4
+        uses: step-security/harden-runner@v2.24.0
         with:
           egress-policy: audit
           disable-telemetry: true
@@ -53,29 +53,29 @@ jobs:
     name: Format
     permissions:
       contents: read
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       - name: Harden Runner
-        uses: step-security/harden-runner@v2.19.4
+        uses: step-security/harden-runner@v2.24.0
         with:
           egress-policy: audit
           disable-telemetry: true
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-      - uses: dprint/check@v2.5
+      - uses: dprint/check@v2.7
   clippy:
     name: Clippy
     permissions:
       contents: read
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     strategy:
       fail-fast: false
       matrix:
         toolchain: [stable, beta]
     steps:
       - name: Harden Runner
-        uses: step-security/harden-runner@v2.19.4
+        uses: step-security/harden-runner@v2.24.0
         with:
           egress-policy: audit
           disable-telemetry: true
@@ -92,13 +92,13 @@ jobs:
     name: ubuntu / ${{ matrix.msrv }}
     permissions:
       contents: read
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     strategy:
       matrix:
         msrv: ["1.88.0"]
     steps:
       - name: Harden Runner
-        uses: step-security/harden-runner@v2.19.4
+        uses: step-security/harden-runner@v2.24.0
         with:
           egress-policy: audit
           disable-telemetry: true
@@ -106,7 +106,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Install ${{ matrix.msrv }}
-      - uses: dtolnay/rust-toolchain@stable
+        uses: dtolnay/rust-toolchain@stable
         with:
           toolchain: ${{ matrix.msrv }}
       - name: cargo +${{ matrix.msrv }} check
@@ -115,10 +115,10 @@ jobs:
     name: Code coverage
     permissions:
       contents: read
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       - name: Harden Runner
-        uses: step-security/harden-runner@v2.19.4
+        uses: step-security/harden-runner@v2.24.0
         with:
           egress-policy: audit
           disable-telemetry: true
