@@ -19,9 +19,9 @@ workflows:
     '.github/workflows/general.yml':
         - 'actions/checkout@v7.0.1'
         - 'codecov/codecov-action@v7.1.1'
-        - 'dprint/check@v2.5'
+        - 'dprint/check@v2.7'
         - 'dtolnay/rust-toolchain@stable'
-        - 'step-security/harden-runner@v2.19.4'
+        - 'step-security/harden-runner@v2.24.0'
     '.github/workflows/links.yml':
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v7.0.1'
@@ -113,9 +113,9 @@ dependencies:
         commit: 'sha1-7f9d0819ca1c008ade73f4b41fa9d258d48f605b'
         owner_id: 36412122
         repo_id: 181782286
-    'dprint/check@v2.5':
-        ref: 'v2.5'
-        commit: 'sha1-7dc032d8874778fc024f6f9b4a7e6d896782c330'
+    'dprint/check@v2.7':
+        ref: 'v2.7'
+        commit: 'sha1-84bad67496489d795764b52b60d0667746b2961f'
         owner_id: 64226271
         repo_id: 347730676
         uses:
@@ -170,5 +170,10 @@ dependencies:
     'step-security/harden-runner@v2.22.1':
         ref: 'v2.22.1'
         commit: 'sha1-ccd8616d44fd3846e67624a50d5aad6d37bf2d25'
+        owner_id: 88700172
+        repo_id: 422287306
+    'step-security/harden-runner@v2.24.0':
+        ref: 'v2.24.0'
+        commit: 'sha1-a0aec960f8e7f7f2a0335a089fb53d28a4bedeab'
         owner_id: 88700172
         repo_id: 422287306
